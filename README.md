@@ -16,7 +16,7 @@ Below, you will find instructions on how to download the pre-compiled executable
 
 ### Option 1: Standalone Executables (Recommended)
 Since `Molektra` is provided as a standalone executable, **no Python environment or additional libraries are required**.
-  1. Go to Releases page on the right side of this repository. <br> <br>
+  1. Go to the Releases page on the right side of this repository. <br> <br>
   2. Download the version corresponding to your operating system:
      - **Windows:** Download `Molektra-v1.1.0-Windows.rar`
      - **macOS (Apple Silicon/ M-series):** Download `Molektra-v1.1.0-macOS-AppleSilicon.zip` (for M1, M2, M3, M4 chips)
@@ -56,9 +56,9 @@ python molektra.py
 </p>
 
 Using `Molektra` is straightforward. Here is the basic workflow to analyze a molecule:
-1. **Launch the app** go to `Load File > Open` to load your molecular structure (e.g., `.xyz`, `.pdb` or `.cif`), or you can simply drop the file into the visualization screen.<br><br>
-2. **Select your atoms** by clicking on the central atom first, followed by the coordinating ligands. Alternatively, click the central atom and press **Cmd + E** (macOs) or **Ctrl+E** (Windows) to automatically select all neighboring atoms.<br><br>
-3. **Run the continous shape measures (CShM) analysis**: Once your central atom is selected, press the `Shape Measures` button. `Molektra` automatically detects the coordinating neighbors to perform the calculations. The CShM values and their corresponding polyhedra will be displayed on a new screen. <br><br>
+1. **Launch the app** and go to `Load File > Open` to load your molecular structure (e.g., `.xyz`, `.pdb` or `.cif`), or you can simply drop the file into the visualization screen.<br><br>
+2. **Select your atoms** by clicking on the central atom first, followed by the coordinating ligands. Alternatively, click the central atom and press **Cmd + E** (macOS) or **Ctrl + E** (Windows) to automatically select all neighboring atoms.<br><br>
+3. **Run the continuous shape measures (CShM) analysis**: Once your central atom is selected, press the `Shape Measures` button. `Molektra` automatically detects the coordinating neighbors to perform the calculations. The CShM values and their corresponding polyhedra will be displayed on a new screen. <br><br>
 4. **Run the symmetry analysis**: First, detect the point group of your selection (mandatory step). Then, click the `Symmetry Measures` button to open a new screen detailing each symmetry element and the global symmetry analysis. <br><br>
 5. **Export the results**: To save your work, press the `Export` button. You can choose to export the 3D visualization as an image or save the numerical data as a results file. <br><br>
 
@@ -72,11 +72,14 @@ For a detailed, step-by-step explanation of all features and advanced visualizat
 </p>
 
 ### How to cite
-If you use `Molektra` in your research, please cite our work: 
-<br><br>
-<a href="https://doi.org/10.5281/zenodo.23106229"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23106229.svg" alt="DOI"></a>
+If you use `Molektra` in your research, please cite our work:
 
+[![DOI](https://img.shields.io/badge/DOI-10.1039%2FD6DT02409B-blue)](https://doi.org/10.1039/D6DT02409B)
 
+### Contact
+For questions, collaborations or further information, please contact:
+- **Laura S.** – [laurasanchez@ub.edu](mailto:laurasanchez@ub.edu)
+Universitat de Barcelona - IQTC UB
 ### Bug reports & Feedback
 Found a bug or have a feature request? Please feel free to open an issue!
 Go to the [Issues](../../issues) tab and describe the problem. Any feedback to improve `Molektra` is highly appreciated. 
